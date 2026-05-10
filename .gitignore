@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+
+# Data downloaded by setup_external.sh — not tracked in git
+data/
+eval_results/
+eval_results_backup/
+full_baseline_stats/
+Tech/
+RTLLM/
+
+# Generated outputs
+scripts/output/
+scripts/data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

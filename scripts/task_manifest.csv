@@ -1,0 +1,203 @@
+eval_row,task_id,source,category
+1,VE_gatesv,VerilogEval,Combinational Logic
+2,VE_rotate100,VerilogEval,Counters & Sequences
+3,VE_review2015_fsmonehot,VerilogEval,FSM & Protocols
+4,VE_dff8ar,VerilogEval,Basic Sequential
+5,VE_kmap3,VerilogEval,Combinational Logic
+6,VE_lemmings1,VerilogEval,FSM & Protocols
+7,VE_2013_q2afsm,VerilogEval,FSM & Protocols
+8,VE_fsm_hdlc,VerilogEval,FSM & Protocols
+9,VE_bugs_mux2,VerilogEval,Bug Fixing
+10,VE_review2015_count1k,VerilogEval,Counters & Sequences
+11,VE_circuit8,VerilogEval,Waveform Reverse Eng.
+12,VE_m2014_q4e,VerilogEval,Combinational Logic
+13,VE_vector4,VerilogEval,Combinational Logic
+14,VE_2014_q3fsm,VerilogEval,FSM & Protocols
+15,VE_zero,VerilogEval,Combinational Logic
+16,VE_always_if2,VerilogEval,Bug Fixing
+17,VE_counter_2bc,VerilogEval,Counters & Sequences
+18,VE_circuit1,VerilogEval,Waveform Reverse Eng.
+19,VE_andgate,VerilogEval,Combinational Logic
+20,VE_mux9to1v,VerilogEval,Combinational Logic
+21,VE_2012_q1g,VerilogEval,Combinational Logic
+22,VE_step_one,VerilogEval,Combinational Logic
+23,VE_count1to10,VerilogEval,Counters & Sequences
+24,VE_m2014_q4d,VerilogEval,Basic Sequential
+25,VE_fsm1,VerilogEval,FSM & Protocols
+26,VE_bugs_case,VerilogEval,Bug Fixing
+27,VE_dff16e,VerilogEval,Basic Sequential
+28,VE_fsm_onehot,VerilogEval,FSM & Protocols
+29,VE_conditional,VerilogEval,Arithmetic & Datapath
+30,VE_gates4,VerilogEval,Combinational Logic
+31,VE_review2015_fancytimer,VerilogEval,FSM & Protocols
+32,VE_ece241_2013_q4,VerilogEval,FSM & Protocols
+33,VE_mux256to1v,VerilogEval,Combinational Logic
+34,VE_hadd,VerilogEval,Arithmetic & Datapath
+35,VE_circuit9,VerilogEval,Waveform Reverse Eng.
+36,VE_ece241_2013_q7,VerilogEval,Basic Sequential
+37,VE_ringer,VerilogEval,Combinational Logic
+38,VE_fsm_serial,VerilogEval,FSM & Protocols
+39,VE_timer,VerilogEval,Counters & Sequences
+40,VE_circuit7,VerilogEval,Waveform Reverse Eng.
+41,VE_gatesv100,VerilogEval,Combinational Logic
+42,VE_vector100r,VerilogEval,Combinational Logic
+43,VE_countslow,VerilogEval,Counters & Sequences
+44,VE_mt2015_eq2,VerilogEval,Arithmetic & Datapath
+45,VE_always_case,VerilogEval,Combinational Logic
+46,VE_circuit3,VerilogEval,Waveform Reverse Eng.
+47,VE_mt2015_q4,VerilogEval,Waveform Reverse Eng.
+48,VE_alwaysblock2,VerilogEval,Basic Sequential
+49,VE_mt2015_muxdff,VerilogEval,Basic Sequential
+50,VE_m2014_q4j,VerilogEval,Arithmetic & Datapath
+51,VE_norgate,VerilogEval,Combinational Logic
+52,VE_fsm3comb,VerilogEval,FSM & Protocols
+53,VE_fsm_serialdata,VerilogEval,FSM & Protocols
+54,VE_vector3,VerilogEval,Combinational Logic
+55,VE_history_shift,VerilogEval,Counters & Sequences
+56,VE_bugs_addsubz,VerilogEval,Bug Fixing
+57,VE_truthtable1,VerilogEval,Combinational Logic
+58,VE_circuit5,VerilogEval,Waveform Reverse Eng.
+59,VE_m2014_q3,VerilogEval,Combinational Logic
+60,VE_m2014_q4f,VerilogEval,Basic Sequential
+61,VE_gshare,VerilogEval,Counters & Sequences
+62,VE_vector5,VerilogEval,Combinational Logic
+63,VE_mt2015_q4a,VerilogEval,Combinational Logic
+64,VE_dff8p,VerilogEval,Basic Sequential
+65,VE_notgate,VerilogEval,Combinational Logic
+66,VE_wire4,VerilogEval,Combinational Logic
+67,VE_circuit6,VerilogEval,Waveform Reverse Eng.
+68,VE_lemmings4,VerilogEval,FSM & Protocols
+69,VE_review2015_fsm,VerilogEval,FSM & Protocols
+70,VE_always_casez,VerilogEval,Combinational Logic
+71,VE_alwaysblock1,VerilogEval,Combinational Logic
+72,VE_fsm2,VerilogEval,FSM & Protocols
+73,VE_conwaylife,VerilogEval,Counters & Sequences
+74,VE_m2014_q4g,VerilogEval,Basic Sequential
+75,VE_mt2015_q4b,VerilogEval,Waveform Reverse Eng.
+76,VE_m2014_q6,VerilogEval,FSM & Protocols
+77,VE_kmap2,VerilogEval,Combinational Logic
+78,VE_always_case2,VerilogEval,Combinational Logic
+79,VE_ece241_2014_q4,VerilogEval,FSM & Protocols
+80,VE_rule110,VerilogEval,Counters & Sequences
+81,VE_vector1,VerilogEval,Combinational Logic
+82,VE_vector0,VerilogEval,Combinational Logic
+83,VE_review2015_shiftcount,VerilogEval,Counters & Sequences
+84,VE_dff8,VerilogEval,Basic Sequential
+85,VE_xnorgate,VerilogEval,Combinational Logic
+86,VE_lemmings3,VerilogEval,FSM & Protocols
+87,VE_review2015_fsmseq,VerilogEval,FSM & Protocols
+88,VE_fsm3,VerilogEval,FSM & Protocols
+89,VE_mux2to1,VerilogEval,Combinational Logic
+90,VE_lfsr5,VerilogEval,Counters & Sequences
+91,VE_dff,VerilogEval,Basic Sequential
+92,VE_lfsr32,VerilogEval,Counters & Sequences
+93,VE_7420,VerilogEval,Combinational Logic
+94,VE_2014_q3bfsm,VerilogEval,FSM & Protocols
+95,VE_fsm2s,VerilogEval,FSM & Protocols
+96,VE_m2014_q4b,VerilogEval,Basic Sequential
+97,VE_fadd,VerilogEval,Arithmetic & Datapath
+98,VE_m2014_q4k,VerilogEval,Counters & Sequences
+99,VE_mux256to1,VerilogEval,Combinational Logic
+100,VE_vectorgates,VerilogEval,Combinational Logic
+101,VE_review2015_fsmshift,VerilogEval,FSM & Protocols
+102,VE_count10,VerilogEval,Counters & Sequences
+103,VE_kmap4,VerilogEval,Combinational Logic
+104,VE_wire,VerilogEval,Combinational Logic
+105,VE_ece241_2014_q5b,VerilogEval,FSM & Protocols
+106,VE_gates100,VerilogEval,Combinational Logic
+107,VE_dualedge,VerilogEval,Basic Sequential
+108,VE_mux2to1v,VerilogEval,Combinational Logic
+109,VE_edgedetect2,VerilogEval,Basic Sequential
+110,VE_ece241_2014_q3,VerilogEval,Combinational Logic
+111,VE_circuit10,VerilogEval,Waveform Reverse Eng.
+112,VE_fsm_ps2data,VerilogEval,FSM & Protocols
+113,VE_edgedetect,VerilogEval,Basic Sequential
+114,VE_circuit4,VerilogEval,Waveform Reverse Eng.
+115,VE_fsm_ps2,VerilogEval,FSM & Protocols
+116,VE_count15,VerilogEval,Counters & Sequences
+117,VE_fsm3s,VerilogEval,FSM & Protocols
+118,VE_fsm3onehot,VerilogEval,FSM & Protocols
+119,VE_m2014_q4a,VerilogEval,Basic Sequential
+120,VE_edgecapture,VerilogEval,Basic Sequential
+121,VE_always_nolatches,VerilogEval,Combinational Logic
+122,VE_popcount3,VerilogEval,Arithmetic & Datapath
+123,VE_vectorr,VerilogEval,Combinational Logic
+124,VE_dff8r,VerilogEval,Basic Sequential
+125,VE_2013_q2bfsm,VerilogEval,FSM & Protocols
+126,VE_ece241_2014_q1c,VerilogEval,Arithmetic & Datapath
+127,VE_ece241_2013_q2,VerilogEval,Combinational Logic
+128,VE_m2014_q6c,VerilogEval,FSM & Protocols
+129,VE_reduction,VerilogEval,Arithmetic & Datapath
+130,VE_gates,VerilogEval,Combinational Logic
+131,VE_wire_decl,VerilogEval,Combinational Logic
+132,VE_7458,VerilogEval,Combinational Logic
+133,VE_2012_q2fsm,VerilogEval,FSM & Protocols
+134,VE_count_clock,VerilogEval,Counters & Sequences
+135,VE_2014_q4a,VerilogEval,Basic Sequential
+136,VE_rule90,VerilogEval,Counters & Sequences
+137,VE_lemmings2,VerilogEval,FSM & Protocols
+138,VE_ece241_2014_q5a,VerilogEval,FSM & Protocols
+139,VE_vector2,VerilogEval,Combinational Logic
+140,VE_m2014_q6b,VerilogEval,FSM & Protocols
+141,VE_kmap1,VerilogEval,Combinational Logic
+142,VE_circuit2,VerilogEval,Waveform Reverse Eng.
+143,VE_always_if,VerilogEval,Combinational Logic
+144,VE_ece241_2013_q12,VerilogEval,Memory & Buffers
+145,VE_shift4,VerilogEval,Counters & Sequences
+146,VE_shift18,VerilogEval,Counters & Sequences
+147,VE_m2014_q4c,VerilogEval,Basic Sequential
+148,VE_ece241_2013_q8,VerilogEval,FSM & Protocols
+149,VE_fsm1s,VerilogEval,FSM & Protocols
+150,VE_m2014_q4i,VerilogEval,Combinational Logic
+151,VE_countbcd,VerilogEval,Counters & Sequences
+152,VE_popcount255,VerilogEval,Arithmetic & Datapath
+153,VE_2014_q3c,VerilogEval,FSM & Protocols
+154,VE_thermostat,VerilogEval,Combinational Logic
+155,VE_2012_q2b,VerilogEval,FSM & Protocols
+156,RTL_right_shifter,RTLLM,Counters & Sequences
+157,RTL_LFSR,RTLLM,Counters & Sequences
+158,RTL_barrel_shifter,RTLLM,Combinational Logic
+159,RTL_asyn_fifo,RTLLM,Memory & Buffers
+160,RTL_LIFObuffer,RTLLM,Memory & Buffers
+161,RTL_up_down_counter,RTLLM,Counters & Sequences
+162,RTL_JC_counter,RTLLM,Counters & Sequences
+163,RTL_ring_counter,RTLLM,Counters & Sequences
+164,RTL_counter_12,RTLLM,Counters & Sequences
+165,RTL_sequence_detector,RTLLM,FSM & Protocols
+166,RTL_fsm,RTLLM,FSM & Protocols
+167,RTL_div_16bit,RTLLM,Arithmetic & Datapath
+168,RTL_radix2_div,RTLLM,Arithmetic & Datapath
+169,RTL_multi_pipe_4bit,RTLLM,Arithmetic & Datapath
+170,RTL_multi_16bit,RTLLM,Arithmetic & Datapath
+171,RTL_multi_pipe_8bit,RTLLM,Arithmetic & Datapath
+172,RTL_multi_8bit,RTLLM,Arithmetic & Datapath
+173,RTL_float_multi,RTLLM,Arithmetic & Datapath
+174,RTL_fixed_point_adder,RTLLM,Arithmetic & Datapath
+175,RTL_adder_bcd,RTLLM,Arithmetic & Datapath
+176,RTL_adder_32bit,RTLLM,Arithmetic & Datapath
+177,RTL_adder_16bit,RTLLM,Arithmetic & Datapath
+178,RTL_adder_8bit,RTLLM,Arithmetic & Datapath
+179,RTL_sub_64bit,RTLLM,Arithmetic & Datapath
+180,RTL_comparator_4bit,RTLLM,Arithmetic & Datapath
+181,RTL_comparator_3bit,RTLLM,Arithmetic & Datapath
+182,RTL_accu,RTLLM,Arithmetic & Datapath
+183,RTL_calendar,RTLLM,Counters & Sequences
+184,RTL_parallel2serial,RTLLM,Counters & Sequences
+185,RTL_width_8to16,RTLLM,Counters & Sequences
+186,RTL_serial2parallel,RTLLM,Counters & Sequences
+187,RTL_pulse_detect,RTLLM,Basic Sequential
+188,RTL_synchronizer,RTLLM,Basic Sequential
+189,RTL_edge_detect,RTLLM,Basic Sequential
+190,RTL_traffic_light,RTLLM,FSM & Protocols
+191,RTL_freq_divbyfrac,RTLLM,Counters & Sequences
+192,RTL_freq_divbyodd,RTLLM,Counters & Sequences
+193,RTL_freq_divbyeven,RTLLM,Counters & Sequences
+194,RTL_freq_div,RTLLM,Counters & Sequences
+195,RTL_signal_generator,RTLLM,Counters & Sequences
+196,RTL_square_wave,RTLLM,Counters & Sequences
+197,RTL_instr_reg,RTLLM,Basic Sequential
+198,RTL_RAM,RTLLM,Memory & Buffers
+199,RTL_alu,RTLLM,Arithmetic & Datapath
+200,RTL_clkgenerator,RTLLM,Counters & Sequences
+201,RTL_pe,RTLLM,Arithmetic & Datapath
+202,RTL_ROM,RTLLM,Memory & Buffers
